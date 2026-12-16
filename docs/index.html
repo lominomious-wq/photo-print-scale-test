@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как проверить масштаб печати фото 3×4 и 35×45 мм — тестовый лист A4</title>
+<meta name="description" content="Напечатайте две контрольные шкалы по 100 мм и измерьте рамки для фото на документы. Бесплатный тест принтера на одном листе A4 без загрузки снимков.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#104339">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#173b36;background:#f6f5ee;font:18px/1.57 system-ui,sans-serif}
+a{color:#00634f;text-underline-offset:.18em}
+header,main,footer{width:min(1080px,90%);margin:auto}
+header,footer,.actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header,footer{justify-content:space-between;font-size:.95rem;padding:1.35rem 0;border-bottom:1px solid #c1d1c6}
+header strong{font-size:1.35rem;letter-spacing:-.05em}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:6%;align-items:center;padding:clamp(2rem,6vw,4.7rem) 0}
+.label{font-size:.77rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#34695a}
+h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.08;letter-spacing:-.038em;text-wrap:balance;margin:.48em 0}
+h1{font-size:clamp(2.4rem,4.85vw,4.1rem)}
+h2{font-size:clamp(1.95rem,3.8vw,2.85rem)}
+.hero p{font-size:1.09em}
+button{border:none;background:#104339;color:white;cursor:pointer;padding:.85rem 1.2rem;border-radius:10px;font:inherit;font-weight:650;font-size:1rem}
+button:hover{background:#086f58}
+button:focus-visible,a:focus-visible{outline:3px solid #db6818;outline-offset:3px}
+.actions{margin:1.7rem 0 .6rem}
+small{color:#4d655d;font-size:.89rem}
+figure{margin:0;background:#cbe4d7;padding:8% 12% 5%;border-radius:1.35rem}
+svg{display:block;width:100%;height:auto;box-shadow:0 6px 18px #20443624}
+figcaption{text-align:center;font-size:.85rem;font-weight:600;margin-top:1rem}
+.guide{max-width:740px;margin:0 auto 3.8rem}
+ol{padding-left:1.45em}li{margin:1em 0;padding-left:.25em}li::marker{font-weight:bold;color:#147055}
+dl{margin:1.6em 0 2.4em}dt{font-weight:bold;color:#174e42;margin:0;padding:1.05rem 0 .25rem;border-top:1px solid #bdccc3}dd{margin:0 0 1.05rem}
+.note{background:#f9e4b7;padding:1.2rem 1.4rem;border-radius:14px;margin:1.8rem 0}
+footer{border-top:1px solid #c1d1c6;border-bottom:0}
+@media screen and (max-width:760px){.hero{grid-template-columns:1fr;gap:2rem}figure{max-width:410px;justify-self:center}body{font-size:17px}}
+@page{size:A4 portrait;margin:0}
+@media print{
+header,footer,.intro,.guide,figcaption{display:none}
+html,body,main,.hero,figure,svg{display:block;margin:0;padding:0;border:0;border-radius:0;box-shadow:none;background:white;width:210mm;height:297mm;max-width:none}
+}
+</style>
+</head>
+<body>
+<header><strong>Птичка · Фотомастерская</strong><a href="#read">Как читать шкалы ↓</a></header>
+<main>
+<article>
+<div class="hero">
+<div class="intro">
+<div class="label">Тест принтера · 1 лист A4</div>
+<h1>Почему фото 3×4 вышло на миллиметр уже?</h1>
+<p>Попробуйте сначала напечатать две линейки. Если вместо 100 мм на бумаге получится 97, портрет шириной 30 мм уменьшится до 29,1 мм. Так можно найти причину ещё до печати на фотобумаге.</p>
+<div class="actions"><button type="button" id="print">Распечатать тест A4</button><a href="https://github.com/lominomious-wq/photo-print-scale-test/blob/main/scale-test-a4.svg">Открыть исходный SVG</a></div>
+<small>Только шкалы и рамки. Загружать фотографии не нужно.</small>
+</div>
+<figure>
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297" lang="ru" role="img" aria-labelledby="title desc">
+  <title id="title">Проверка масштаба печати на листе А4</title>
+  <desc id="desc">Шкалы длиной 100 мм по обеим осям и рамки 30 на 40 и 35 на 45 мм. Измеряйте между серединами крайних линий.</desc>
+  <defs>
+    <g id="scale" stroke="currentColor" stroke-width="0.25" fill="none">
+      <path d="M0 0H100 M0 -5V5 M100 -5V5"/>
+      <path d="M10 -2V2 M20 -2V2 M30 -2V2 M40 -2V2 M50 -3V3 M60 -2V2 M70 -2V2 M80 -2V2 M90 -2V2"/>
+    </g>
+  </defs>
+  <rect width="210" height="297" fill="white"/>
+  <g font-family="Arial, sans-serif" color="#142e35" fill="#142e35" font-size="4.2">
+    <text x="22" y="23" fill="#00715d" font-size="4" font-weight="bold" letter-spacing="0.7">ПТИЧКА  /  ТЕСТ ПРИНТЕРА</text>
+    <text x="22" y="39" font-size="8.5" font-weight="bold">Масштаб печати</text>
+    <text x="22" y="51">А4 · Книжная ориентация · Масштаб 100% · Без подгонки</text>
+    <use href="#scale" transform="translate(50 81)"/>
+    <use href="#scale" transform="translate(32 98) rotate(90)"/>
+    <g text-anchor="middle" font-size="4">
+      <text x="100" y="71">100 мм по горизонтали</text>
+      <text transform="translate(22 148) rotate(-90)">100 мм по вертикали</text>
+      <text x="50" y="93">0</text><text x="100" y="93">50</text><text x="150" y="93">100</text>
+      <text x="42" y="99.5">0</text><text x="42" y="149.5">50</text><text x="42" y="199.5">100</text>
+      <g fill="none" stroke="currentColor" stroke-width="0.2">
+        <rect x="64" y="128" width="30" height="40"/>
+        <rect x="122" y="123" width="35" height="45"/>
+      </g>
+      <text x="79" y="179">30 × 40 мм</text><text x="139.5" y="179">35 × 45 мм</text>
+    </g>
+    <path d="M22 215H188" stroke="#819590" stroke-width="0.2"/>
+    <text x="22" y="228" font-size="5" font-weight="bold">Проверка обычной линейкой</text>
+    <text x="22" y="240">1. Измерьте расстояние между центрами крайних штрихов.</text>
+    <text x="22" y="249">2. Запишите результат по каждой оси. Обе шкалы равны 100 мм.</text>
+    <text x="22" y="258">3. Проверьте ширину и высоту рамок перед печатью фотографий.</text>
+    <text x="22" y="274" fill="#00715d">Горизонталь __________ мм</text><text x="108" y="274" fill="#00715d">Вертикаль __________ мм</text>
+  </g>
+</svg>
+<figcaption>Предпросмотр. Измеряйте на бумаге.</figcaption>
+</figure>
+</div>
+<div class="guide">
+<h2>Как распечатать тестовый лист</h2>
+<ol>
+<li>Положите в принтер обычную бумагу A4. Откройте печать кнопкой выше или через меню браузера.</li>
+<li>Выберите A4, книжную ориентацию и масштаб 100%. Отключите подгонку под область печати и колонтитулы. Если браузер позволяет, выберите поля «Нет». В предпросмотре должна остаться одна страница с двумя шкалами.</li>
+<li>Приложите нулевую отметку линейки к середине первого длинного штриха. Измерьте расстояние до середины последнего. Повторите по вертикали и запишите оба числа внизу листа.</li>
+</ol>
+<h2 id="read">Что говорят две шкалы</h2>
+<dl>
+<dt>Обе по 100 мм</dt><dd>Проверьте рамки. У левой стороны должны быть 30 и 40 мм, у правой — 35 и 45 мм. Если размеры совпали, проверьте, как открывали саму фотографию. Просмотрщик снимков может автоматически растянуть один портрет на весь лист.</dd>
+<dt>Обе по 97 мм</dt><dd>Лист уменьшился на 3%. Проверьте два места — окно печати браузера и свойства принтера. Даже при масштабе 100% в браузере драйвер может подгонять лист под поля. После изменения настройки повторите тест.</dd>
+<dt>По горизонтали 100 мм, по вертикали 98 мм</dt><dd>Ширина сохранилась, высота уменьшилась. В таком случае портрет 35×45 станет примерно 35×44,1 мм. Проверьте размер бумаги и отключите растяжение по отдельным осям. Повторите замер на втором листе.</dd>
+</dl>
+<h2>Как перенести проверку на фото</h2>
+<p>Для пропуска 3×4 и портрета 35×45 нужны разные рамки. Если растянуть первый снимок ровно до границ второго, лицо станет шире. Вернитесь к исходному кадру и заново выставьте границы портрета. В качестве примера посмотрите <a href="https://birdphoto.ru/foto-35x45-online">параметры формата 35×45 мм в «Птичке»</a>.</p>
+<p class="note"><strong>Если печатаете в фотосалоне.</strong> Результат теста на домашнем A4 относится только к этим настройкам и принтеру. Для готового листа 10×15 попросите печать без обрезки и увеличения. Измерьте один портрет до нарезки.</p>
+<p>Тест проверяет масштаб. Требования к положению головы, фону и размеру файла уточните в организации, которая принимает снимок.</p>
+</div>
+</article>
+</main>
+<footer><span>Проверка масштаба печати</span><a href="https://github.com/lominomious-wq/photo-print-scale-test">Исходные файлы на GitHub</a></footer>
+<script>document.getElementById('print').addEventListener('click', () => window.print());</script>
+</body>
+</html>
