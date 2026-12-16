@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297" lang="ru" role="img" aria-labelledby="title desc">
+  <title id="title">Проверка масштаба печати на листе А4</title>
+  <desc id="desc">Шкалы длиной 100 мм по обеим осям и рамки 30 на 40 и 35 на 45 мм. Измеряйте между серединами крайних линий.</desc>
+  <defs>
+    <g id="scale" stroke="currentColor" stroke-width="0.25" fill="none">
+      <path d="M0 0H100 M0 -5V5 M100 -5V5"/>
+      <path d="M10 -2V2 M20 -2V2 M30 -2V2 M40 -2V2 M50 -3V3 M60 -2V2 M70 -2V2 M80 -2V2 M90 -2V2"/>
+    </g>
+  </defs>
+  <rect width="210" height="297" fill="white"/>
+  <g font-family="Arial, sans-serif" color="#142e35" fill="#142e35" font-size="4.2">
+    <text x="22" y="23" fill="#00715d" font-size="4" font-weight="bold" letter-spacing="0.7">ПТИЧКА  /  ТЕСТ ПРИНТЕРА</text>
+    <text x="22" y="39" font-size="8.5" font-weight="bold">Масштаб печати</text>
+    <text x="22" y="51">А4 · Книжная ориентация · Масштаб 100% · Без подгонки</text>
+    <use href="#scale" transform="translate(50 81)"/>
+    <use href="#scale" transform="translate(32 98) rotate(90)"/>
+    <g text-anchor="middle" font-size="4">
+      <text x="100" y="71">100 мм по горизонтали</text>
+      <text transform="translate(22 148) rotate(-90)">100 мм по вертикали</text>
+      <text x="50" y="93">0</text><text x="100" y="93">50</text><text x="150" y="93">100</text>
+      <text x="42" y="99.5">0</text><text x="42" y="149.5">50</text><text x="42" y="199.5">100</text>
+      <g fill="none" stroke="currentColor" stroke-width="0.2">
+        <rect x="64" y="128" width="30" height="40"/>
+        <rect x="122" y="123" width="35" height="45"/>
+      </g>
+      <text x="79" y="179">30 × 40 мм</text><text x="139.5" y="179">35 × 45 мм</text>
+    </g>
+    <path d="M22 215H188" stroke="#819590" stroke-width="0.2"/>
+    <text x="22" y="228" font-size="5" font-weight="bold">Проверка обычной линейкой</text>
+    <text x="22" y="240">1. Измерьте расстояние между центрами крайних штрихов.</text>
+    <text x="22" y="249">2. Запишите результат по каждой оси. Обе шкалы равны 100 мм.</text>
+    <text x="22" y="258">3. Проверьте ширину и высоту рамок перед печатью фотографий.</text>
+    <text x="22" y="274" fill="#00715d">Горизонталь __________ мм</text><text x="108" y="274" fill="#00715d">Вертикаль __________ мм</text>
+  </g>
+</svg>
